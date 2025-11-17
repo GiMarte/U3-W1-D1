@@ -1,8 +1,8 @@
-const ButtonComponent = function ({name,bg}) {
+const ButtonComponent = function ({ name, className, ...rest }) {
   return (
-    <>
-      <button className="bg-info">{name}</button>
-    </>
+    <button className={className} {...rest}>
+      {name}
+    </button>
   );
 };
 
